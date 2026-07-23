@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agente do Tempo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Agente do Tempo</h1>
+    </header>
+
+    <main>
+
+        <section id="relogio">
+            <h2>Data e Hora Atual</h2>
+            <p id="hora"></p>
+            <p id="data"></p>
+        </section>
+
+        <section id="idade">
+            <h2>Calculadora de Idade</h2>
+
+            <label for="nascimento">Data de nascimento:</label>
+            <input
+                type="date"
+                id="nascimento"
+                min="1900-01-01"
+                max="2099-12-31">
+
+            <button onclick="calcularIdade()">Calcular</button>
+
+            <p id="resultadoIdade"></p>
+        </section>
+
+        <section id="aniversario">
+            <h2>Próximo Aniversário</h2>
+            <p id="proximoAniversario"></p>
+        </section>
+
+        <section id="contador">
+            <h2>Contagem Regressiva</h2>
+            <p id="contagem"></p>
+        </section>
+
+        <section id="datasEspeciais">
+            <h2>Datas Especiais</h2>
+            <ul id="listaDatas"></ul>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
